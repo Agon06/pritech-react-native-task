@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "PRITECH Task Manager",
+    "slug": "pritech-task-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

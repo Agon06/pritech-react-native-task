@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+.agents/
+dist/
+dist-web/
+dist-clean/
+dist-debug/
+dist-final/
+expo-web.log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
